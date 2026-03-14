@@ -1,0 +1,45 @@
+body {
+    background-color: #f4f4f9;
+    color: #333;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+
+.timer-container {
+    display: flex;
+    justify-content: center; 
+    gap: 15px; 
+    margin-top: 30px;
+}
+
+
+.time-box {
+    display: flex;
+    flex-direction: column; 
+    width: 80px;
+}
+
+.number {
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    padding: 15px 0;
+}
+
+
+.label {
+    font-size: 14px;
+    color: #333;
+    padding: 5px 0;
+}
+
+
+.blue-bg {
+    background-color: #3ba4f0; 
+}
+
+.gray-bg {
+    background-color: #e2e2e2;
+}
